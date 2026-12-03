@@ -1,0 +1,97 @@
+{
+  "users": [],
+  "products": [
+    {
+      "id": 1,
+      "name": "Men's Casual Denim Jacket",
+      "brand": "Levi's",
+      "category": "Men's Clothing",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5",
+      "description": "Stylish and comfortable denim jacket designed for everyday casual wear.",
+      "deliveryTime": "3-5 Days",
+      "warranty": "No Warranty",
+      "rating": 4.7,
+      "price": 2499,
+      "stock": 30,
+      "currency": "INR",
+      "highlight": "Premium Denim Quality",
+      "color": "Blue",
+      "features": [
+        "Premium Denim Fabric",
+        "Comfortable Fit",
+        "Button Closure",
+        "Multiple Pockets"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Women's Floral Summer Dress",
+      "brand": "Zara",
+      "category": "Women's Clothing",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446",
+      "description": "Elegant floral summer dress made with lightweight fabric, perfect for casual outings and special occasions.",
+      "deliveryTime": "2-4 Days",
+      "warranty": "No Warranty",
+      "rating": 4.8,
+      "price": 1899,
+      "stock": 45,
+      "currency": "INR",
+      "highlight": "Elegant Floral Design",
+      "color": "Pink",
+      "features": [
+        "Lightweight Fabric",
+        "Floral Print",
+        "Comfortable Fit",
+        "Breathable Material"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Nike Air Max Sneakers",
+      "brand": "Nike",
+      "category": "Footwear",
+      "budget": "High",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "description": "Modern and stylish sneakers featuring comfortable cushioning and durable construction.",
+      "deliveryTime": "3-5 Days",
+      "warranty": "6 Months",
+      "rating": 4.9,
+      "price": 8995,
+      "stock": 25,
+      "currency": "INR",
+      "highlight": "Premium Comfort",
+      "color": "Red",
+      "features": [
+        "Air Cushioning",
+        "Breathable Material",
+        "Lightweight Design",
+        "Durable Rubber Sole"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Women's Leather Handbag",
+      "brand": "H&M",
+      "category": "Accessories",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3",
+      "description": "Elegant everyday handbag with a spacious interior and stylish design.",
+      "deliveryTime": "2-3 Days",
+      "warranty": "6 Months",
+      "rating": 4.6,
+      "price": 1599,
+      "stock": 35,
+      "currency": "INR",
+      "highlight": "Elegant Design",
+      "color": "Brown",
+      "features": [
+        "Premium Finish",
+        "Spacious Interior",
+        "Adjustable Strap",
+        "Secure Zip Closure"
+      ]
+    }
+  ]
+}
